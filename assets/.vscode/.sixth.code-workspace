@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../.sixth"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../controllers"
+		},
+		{
+			"path": "../../models"
+		},
+		{
+			"path": "../../views"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": ".sixth"
+	}
+}
